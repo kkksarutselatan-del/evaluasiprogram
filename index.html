@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evaluasi Akhir Tahun KKKS Arut Selatan</title>
+<style>
+:root{--navy:#0f2a4a;--navy2:#1c4170;--gold:#c8963e;--bg:#f3f5f9;--card:#fff;--tx:#1b2433;--mu:#66738a;--ln:#dde3ee;--ok:#1f8a5b;--warn:#d98a1c;--bad:#c0392b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx)}
+.top{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:14px 24px;display:flex;align-items:center;gap:14px;border-bottom:4px solid var(--gold)}
+.top .lg{width:42px;height:42px;border-radius:10px;background:var(--gold);display:grid;place-items:center;font-weight:800;color:var(--navy)}
+.top h1{font-size:17px;margin:0;font-weight:800}.top small{opacity:.8;font-size:12px}.top .sp{flex:1}
+.pill{display:inline-block;padding:3px 11px;border-radius:99px;font-size:12px;font-weight:700;background:#e8eefa;color:var(--navy)}
+.top .pill{background:rgba(255,255,255,.15);color:#fff}
+main{max-width:1200px;margin:0 auto;padding:22px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:22px;box-shadow:0 2px 8px rgba(15,42,74,.05)}
+.btn{border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;background:var(--navy);color:#fff}
+.btn:hover{background:var(--navy2)}.btn.g{background:var(--gold);color:var(--navy)}.btn.o{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.btn.r{background:var(--bad)}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.s{padding:6px 12px;font-size:13px}
+input,select,textarea{font:inherit;width:100%;padding:10px 12px;border:1.5px solid var(--ln);border-radius:10px;background:#fff;color:var(--tx)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--navy2)}label.f{display:block;font-size:12px;font-weight:700;color:var(--mu);margin:12px 0 4px}
+.login{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:10px}
+.login h3{margin:0 0 4px;color:var(--navy)}.login p{color:var(--mu);font-size:13px;margin:0 0 8px}
+.hero{text-align:center;padding:26px 10px}.hero h2{font-size:26px;color:var(--navy);margin:6px 0}.hero p{color:var(--mu)}
+.cat{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:12px;padding:4px 12px;border-radius:99px;letter-spacing:.4px;text-transform:uppercase}
+.qt{font-size:22px;font-weight:700;line-height:1.4;margin:12px 0;color:var(--navy)}
+.ctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.ctx div{background:#f6f8fc;border:1px solid var(--ln);border-radius:10px;padding:9px 12px;font-size:13px}.ctx b{display:block;font-size:11px;color:var(--mu);text-transform:uppercase;margin-bottom:2px}
+.ctx .hl{background:#fff7e6;border-color:var(--gold)}
+.rate{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+.rate label{border:2px solid var(--ln);border-radius:12px;padding:12px 4px;text-align:center;cursor:pointer;font-size:12px;font-weight:600;background:#fff}
+.rate label b{display:block;font-size:24px;color:var(--navy)}.rate input{display:none}
+.rate label:has(input:checked){border-color:var(--navy);background:var(--navy);color:#fff}.rate label:has(input:checked) b{color:var(--gold)}
+.rate.dis label{opacity:.55;pointer-events:none}
+.prog{height:8px;background:#e6ebf4;border-radius:9px;overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#e8b85d)}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{border:0;background:#e3e9f4;padding:9px 18px;border-radius:10px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}.tabs button.on{background:var(--navy);color:#fff}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}@media(max-width:860px){.two{grid-template-columns:1fr}.rate{grid-template-columns:repeat(5,1fr);gap:4px}.rate label{font-size:10px}}
+.bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}.bar span.l{width:150px;flex:none;font-weight:600}.bar .t{flex:1;height:20px;background:#e9eef7;border-radius:7px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--navy2);border-radius:7px;transition:width .5s}.bar em{width:48px;text-align:right;font-style:normal;font-weight:700}
+.big{font-size:56px;font-weight:800;color:var(--navy);line-height:1}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}.kpi div{background:#f6f8fc;border:1px solid var(--ln);border-radius:12px;padding:14px}.kpi small{color:var(--mu);font-weight:600}.kpi b{display:block;font-size:26px;color:var(--navy)}
+.chips span{display:inline-block;background:#e8f5ee;color:var(--ok);font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;margin:2px}
+.note{background:#f6f8fc;border-left:4px solid var(--gold);padding:7px 11px;margin:6px 0;border-radius:6px;font-size:13px}
+.rec{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:14px}.rec .pill{flex:none;height:fit-content}
+.p1{background:#fde8e5;color:var(--bad)}.p2{background:#fff3dc;color:#a76400}.p3{background:#e3f5ec;color:var(--ok)}
+.mon{border:1px solid var(--ln);border-radius:12px;margin:10px 0;overflow:hidden}.mon>summary{padding:12px 16px;font-weight:800;cursor:pointer;background:#f6f8fc;color:var(--navy)}.mon .in{padding:14px}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.qr{display:grid;grid-template-columns:190px 1fr 60px auto;gap:8px;margin:8px 0;align-items:start}@media(max-width:760px){.qr{grid-template-columns:1fr}}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:11px 20px;border-radius:10px;font-weight:600;display:none;z-index:9}
+.err{background:#fde8e5;color:var(--bad);padding:8px 14px;font-weight:700;text-align:center}
+.disp main{max-width:1500px}.disp .qt{font-size:34px}.disp .big{font-size:84px}.disp .bar{font-size:18px}.disp .bar .t{height:30px}.disp .ctx{font-size:16px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center}.nav .sp{flex:1}.nav .on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.dash{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}.dash .kpi{margin:0 0 18px}.dash .kpi div{background:#fff}
+.two>*,.dash>*{min-width:0}.mt{margin-top:18px}
+.donut{width:170px;height:170px;border-radius:50%;flex:none;display:grid;place-items:center}.donut div{width:112px;height:112px;border-radius:50%;background:#fff;display:grid;place-content:center;text-align:center}.donut b{font-size:30px;color:var(--navy)}
+.leg{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:12px}.leg ul{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.9}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.cols{display:flex;gap:6px;align-items:flex-end;margin-top:14px}.cols div{flex:1;text-align:center;font-size:12px;font-weight:700;min-width:0}.cols .t{height:150px;display:flex;align-items:flex-end;background:#f0f3f9;border-radius:6px;margin:4px 0}.cols .t i{display:block;width:100%;background:var(--navy2);border-radius:6px}
+.list{max-height:70vh;overflow:auto;margin-top:8px}.who{padding:9px 0;border-bottom:1px solid var(--ln);font-size:13px}.who b{font-size:14px}.who small{display:block;color:var(--mu)}.who .prog{height:5px;margin-top:5px}
+.heat{width:100%;border-collapse:collapse;font-size:12px;text-align:center}.heat th,.heat td{padding:6px;border:2px solid #fff}.heat th:first-child{text-align:left}.scroll{overflow-x:auto}
+.sync{font-size:12px;font-weight:700;color:var(--mu);margin-left:8px}
+@media(max-width:980px){.dash{grid-template-columns:1fr}}
+@media(max-width:560px){.top{padding:10px 12px;gap:10px}.top .lg,.top small,.top .pill{display:none}.top h1{font-size:14px}main{padding:12px}.card{padding:16px}.qt{font-size:19px}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.top,.noprint,#toast{display:none}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+</style></head><body>
+<div id="err" class="err" style="display:none">Koneksi ke Google Sheets terputus. Mencoba lagi…</div>
+<div class="top"><div class="lg">K</div><div><h1 id="jd">Evaluasi Akhir Tahun 2026 &amp; Rekomendasi Program 2027</h1><small>Kelompok Kerja Kepala Sekolah (KKKS) Kecamatan Arut Selatan</small></div><div class="sp"></div><span id="rl" class="pill" style="display:none"></span><button id="out" class="btn g s noprint" style="display:none" onclick="keluar()">Keluar</button></div>
+<main id="v"></main><div id="toast"></div>
+<script>
+/* ===== PENGATURAN: tempel URL Web App Apps Script di bawah (atau isi lewat layar login) ===== */
+const API_URL='';
+/* ============================================================================================ */
+const $=s=>document.querySelector(s),lc=s=>String(s||'').trim().toLowerCase();
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KAT=['Tujuan Kegiatan','Pembicara','Indikator Keberhasilan','Keterkaitan Program','Implementasi di Sekolah'];
+const SK=['Sangat Kurang','Kurang','Cukup','Baik','Sangat Baik'],IM=['Belum diterapkan','Tahap perencanaan','Sebagian kecil','Sebagian besar','Penuh & berkelanjutan'];
+const DEF=[
+[1,'Januari','Rapat Koordinasi Awal Tahun & Penyusunan Program KKKS','Menyusun program kerja KKKS yang selaras kebijakan pendidikan','Ketua KKKS','Dokumen program KKKS 2026 tersusun dan disahkan','Program Pembinaan KS, Perencanaan Berbasis Data, PMM Komunitas','SDN-4 Mendawai'],
+[2,'Februari','Penguatan Kepemimpinan Pembelajaran Kepala Sekolah','Meningkatkan peran KS sebagai pemimpin pembelajaran','Pengawas Sekolah','KS memahami peran dan praktik kepemimpinan pembelajaran','Transformasi Kepemimpinan, PMM Pelatihan KS','SDN-4 Baru'],
+[3,'Maret','Perencanaan Sekolah (RKJM, RKT, RKAS)','Meningkatkan kualitas perencanaan berbasis data','Sujargo, S.Pd.SD., M.Pd.','Dokumen RKJM/RKT/RKAS sesuai ketentuan','Perencanaan Berbasis Data, IKM','SDI Darul Hikam'],
+[4,'April','Supervisi Akademik & Manajerial','Meningkatkan mutu supervisi pembelajaran','Pengawas Sekolah','Terlaksananya supervisi dan tindak lanjut','Pembinaan KS, PMM Supervisi','SDN-2 Sidorejo'],
+[5,'Mei','Implementasi Kurikulum Merdeka & Pembelajaran Mendalam','Menguatkan implementasi IKM di SD','Cucu Sukmara','Praktik baik pembelajaran terdokumentasi','IKM, PMM Perangkat Ajar','SDN-4 Pasir Panjang'],
+[6,'Juni','Evaluasi Hasil Belajar Semester Genap','Bimtek E-Raport','Hasbullah Jaini, S.Pd.SD., M.M.','Laporan analisis hasil belajar','Asesmen Nasional, IKM','SDS Sumbermas Sarana Selangkun'],
+[7,'Juli','Persiapan Tahun Ajaran Baru','Menyiapkan program sekolah TA 2026/2027','Pengawas Sekolah','Program sekolah siap dilaksanakan','Manajemen Sekolah, IKM','SD Hidayattul Thulab'],
+[8,'Agustus','Penguatan Pendidikan Karakter & Budaya Positif','Membangun iklim sekolah yang aman dan positif','Kepala SDN-1 Sidorejo','Program budaya positif berjalan','Profil Pelajar Pancasila, PMM','SDN-5 Madurejo'],
+[9,'September','Pengelolaan Administrasi & Sarpras Sekolah','Meningkatkan tata kelola sekolah','Kepala SDN-1 Madurejo','Administrasi sekolah tertib','Tata Kelola Sekolah, Dinas Pendidikan','SDN-5 Baru'],
+[10,'Oktober','Pemanfaatan TIK dalam Manajemen Sekolah','Meningkatkan literasi digital KS','Syarif Winata, S.T.','KS mampu memanfaatkan platform digital','Transformasi Digital, PMM','SDN-6 Mendawai'],
+[11,'November','Monitoring & Evaluasi Program Sekolah','Menilai ketercapaian program sekolah','Pengawas Sekolah','Laporan Monev tersusun','Penjaminan Mutu Pendidikan','SDN-6 Baru'],
+[12,'Desember','Evaluasi Akhir Tahun & Rekomendasi Program 2027','Menyusun laporan akhir dan rencana tindak lanjut','Pengurus KKKS','Laporan akhir dan rekomendasi','Akuntabilitas Kinerja, Dinas Pendidikan','SDN-6 Madurejo']].map(r=>({no:r[0],bulan:r[1],materi:r[2],tujuan:r[3],pembicara:r[4],indikator:r[5],keterkaitan:r[6],tempat:r[7]}));
+function defQ(b){return [['Tujuan Kegiatan',`Sejauh mana kegiatan "${b.materi}" mencapai tujuannya, yaitu ${b.tujuan[0].toLowerCase()+b.tujuan.slice(1)}?`],
+['Pembicara',`Bagaimana penilaian Anda atas penguasaan materi, penyampaian, dan manfaat dari narasumber (${b.pembicara})?`],
+['Indikator Keberhasilan',`Seberapa tercapai indikator keberhasilan berikut: ${b.indikator}?`],
+['Keterkaitan Program',`Seberapa jelas keterkaitan kegiatan ini dengan program: ${b.keterkaitan}?`],
+['Implementasi di Sekolah','Sejauh mana hasil kegiatan ini sudah Anda terapkan di sekolah Anda?']]
+.map((x,i)=>({id:`q${b.no}-${i+1}`,no:b.no,kategori:x[0],teks:x[1],tipe:i==4?'implementasi':'skala',urutan:i+1}))}
+const J=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+let S=J('kkks',null),D=null,T=null,ED=null,tab='kontrol',page='dasbor',pos=-1,antre=J('kkks_antre',[]),kirimJalan=false,sinkron='',muat=null;
+const save=()=>localStorage.setItem('kkks',JSON.stringify(S)),api=()=>API_URL||localStorage.api||'';
+const simpanAntre=()=>localStorage.setItem('kkks_antre',JSON.stringify(antre));
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t.h);t.h=setTimeout(()=>t.style.display='none',2800)}
+/* Ambil data. Server hanya mengirim ulang bila ada perubahan (nomor versi v). Hasil: true bila data berubah. */
+async function load(){const p=new URLSearchParams({t:Date.now()});if(D)p.set('v',D.v);
+if(S.role=='peserta'){p.set('mode','peserta');p.set('nama',S.nama);p.set('sekolah',S.sekolah)}
+const r=await(await fetch(api()+'?'+p)).json();if(r.error)throw r.error;
+if(r.api!==2){toast('Code.gs di Apps Script belum diperbarui (deploy versi baru)');throw 'versi'}
+if(r.sama)return false;D=r;return true}
+async function post(o){const r=await fetch(api(),{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)});return r.json()}
+const Q=()=>D.pertanyaan.slice().sort((a,b)=>a.no-b.no||a.urutan-b.urutan),B=n=>D.bulan.find(b=>b.no==n)||{},ans=id=>D.jawaban.filter(j=>j.qid===id);
+const avg=a=>a.length?a.reduce((s,x)=>s+ +x,0)/a.length:null,f1=x=>x==null?'–':x.toFixed(2).replace('.',',');
+const pred=x=>x==null?'–':x>=4.2?'Sangat Baik':x>=3.4?'Baik':x>=2.6?'Cukup':'Kurang';
+const me=j=>lc(j.nama)==lc(S.nama)&&lc(j.sekolah)==lc(S.sekolah);
+const labels=q=>q&&q.tipe=='implementasi'?IM:SK;
+
+/* ---------- LOGIN ---------- */
+function viewLogin(){$('#rl').style.display=$('#out').style.display='none';document.body.classList.remove('disp');
+$('#v').innerHTML=`<div class="hero"><h2>Selamat Datang</h2><p>Pilih peran Anda untuk memasuki sesi evaluasi</p></div>
+${api()?'':`<div class="card" style="margin-bottom:18px"><h3 style="margin:0">Hubungkan ke Google Sheets</h3><label class="f">URL Web App Apps Script</label><input id="u" placeholder="https://script.google.com/macros/s/.../exec"><br><br><button class="btn" onclick="localStorage.api=$('#u').value.trim();viewLogin()">Simpan</button></div>`}
+<div class="login">
+<div class="card"><h3>🖥 Tampilan Layar</h3><p>Untuk proyektor: infografis hasil, daftar pengisi, evaluasi, dan rekomendasi.</p><button class="btn" onclick="enter({role:'display'})">Buka Tampilan</button></div>
+<div class="card"><h3>👤 Peserta</h3><p>Anggota KKKS mengisi instrumen.</p><label class="f">Nama Lengkap</label><input id="pn"><label class="f">Jabatan</label><input id="pj" list="jab" value="Kepala Sekolah"><datalist id="jab"><option>Kepala Sekolah</option><option>Plt. Kepala Sekolah</option><option>Pengawas Sekolah</option><option>Pengurus KKKS</option></datalist><label class="f">Asal Sekolah</label><input id="ps" placeholder="mis. SDN-4 Mendawai"><br><br><button class="btn g" onclick="joinP()">Masuk sebagai Peserta</button></div>
+<div class="card"><h3>🔐 Admin</h3><p>Membuka/menutup pengisian dan mengatur instrumen.</p><label class="f">PIN Admin</label><input id="ap" type="password"><br><br><button class="btn" onclick="joinA()">Masuk sebagai Admin</button></div></div>`}
+function joinP(){const n=$('#pn').value.trim(),s=$('#ps').value.trim(),j=$('#pj').value.trim();if(!n||!s||!j)return toast('Nama, jabatan, dan asal sekolah wajib diisi');enter({role:'peserta',nama:n,sekolah:s,jabatan:j})}
+async function joinA(){if(!api())return toast('Isi URL Web App dahulu');const pin=$('#ap').value;try{const r=await post({aksi:'cek',pin});if(r.error)return toast(r.error);enter({role:'admin',pin})}catch(e){toast('Gagal terhubung')}}
+function enter(s){if(!api())return toast('Isi URL Web App dahulu');S=s;save();start()}
+function keluar(){if(antre.length&&!confirm('Masih ada jawaban yang belum terkirim. Tetap keluar? (jawaban disimpan di perangkat ini)'))return;
+clearTimeout(T);S=null;localStorage.removeItem('kkks');D=null;pos=-1;page='dasbor';tab='kontrol';ED=null;viewLogin()}
+function start(){document.body.classList.toggle('disp',S.role=='display');const r=$('#rl');r.style.display=$('#out').style.display='';r.textContent={display:'Tampilan',admin:'Admin',peserta:S.nama+' · '+S.sekolah}[S.role];
+$('#v').innerHTML='<div class="card">Memuat…</div>';D=null;tick(true)}
+const tutup=()=>D.konfig.status=='selesai';
+/* Peserta tidak terus-menerus mengambil data; hanya saat pengisian ditutup / belum siap. */
+function jadwal(){clearTimeout(T);if(!S)return;
+if(S.role=='peserta'&&D&&!tutup()&&D.pertanyaan.length)return;
+T=setTimeout(tick,!D?5000:S.role=='display'?10000:15000)}
+async function tick(force){const s=S;if(!s)return;
+if(!force&&document.hidden)return jadwal();
+while(muat)await muat.catch(()=>{});if(S!==s)return;
+try{muat=load();const baru=await muat;if(S!==s)return;$('#err').style.display='none';
+const y=+D.konfig.tahun;$('#jd').textContent=`Evaluasi Akhir Tahun ${y} & Rekomendasi Program ${y+1}`;
+if(s.role=='peserta'){antre.filter(milik).forEach(a=>{D.jawaban=D.jawaban.filter(j=>j.qid!==a.qid);D.jawaban.push(a)});if(force)daftar()}
+if(force||(baru&&!(s.role=='admin'&&tab!='kontrol')))render()}
+catch(e){if(S===s)$('#err').style.display='block'}finally{muat=null}
+if(S===s)jadwal()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S&&S.role!='peserta')tick()});
+const render=()=>({display:vDisplay,admin:vAdmin,peserta:vPeserta})[S.role]();
+function head(q,b){return `<span class="pill">${esc(b.bulan)} · ${esc(b.materi)}</span><br><br><span class="cat">${esc(q.kategori)}</span><div class="qt">${esc(q.teks)}</div>`}
+function ctx(b,k){const m=[['Tujuan Kegiatan','tujuan'],['Pembicara','pembicara'],['Indikator Keberhasilan','indikator'],['Keterkaitan Program','keterkaitan']];
+return `<div class="ctx">${m.map(x=>`<div class="${x[0]==k?'hl':''}"><b>${x[0]}</b>${esc(b[x[1]])}</div>`).join('')}<div><b>Tempat</b>${esc(b.tempat)}</div></div>`}
+
+/* ---------- PESERTA (mengisi mandiri) ---------- */
+const milik=a=>lc(a.nama)==lc(S.nama)&&lc(a.sekolah)==lc(S.sekolah)&&String(a.tahun)==D.konfig.tahun;
+const daftar=()=>post({aksi:'join',nama:S.nama,sekolah:S.sekolah,jabatan:S.jabatan||''}).catch(()=>{});
+const jawabanku=id=>D.jawaban.find(j=>j.qid===id);
+function belum(dari){const q=Q();for(let k=0;k<q.length;k++){const i=(dari+k)%q.length;if(!jawabanku(q[i].id))return i}return q.length}
+function vPeserta(){const v=$('#v'),qs=Q();
+if(!qs.length)return v.innerHTML='<div class="card hero"><h2>Instrumen belum tersedia</h2><p>Halaman akan berubah otomatis setelah admin menyiapkannya.</p></div>';
+if(tutup())return v.innerHTML=`<div class="card hero"><h2>Pengisian ditutup</h2><p>Terima kasih, <b>${esc(S.nama)}</b>. ${antre.some(milik)?'Ada jawaban yang belum terkirim; jangan hapus data peramban dan hubungi admin.':'Hasil dapat dilihat di layar.'}</p></div>`;
+if(pos<0)pos=belum(0);
+const n=qs.filter(q=>jawabanku(q.id)).length;
+if(pos>=qs.length)return v.innerHTML=`<div class="card hero"><h2>Terima kasih 🙏</h2><p>${n} dari ${qs.length} pertanyaan sudah Anda jawab.</p><p><span class="sync" id="sy">${sinkron}</span></p><button class="btn o" onclick="ke(0)">Periksa / ubah jawaban</button></div>`;
+const q=qs[pos],b=B(q.no),my=jawabanku(q.id),L=labels(q);
+v.innerHTML=`<div class="card"><span class="pill">Soal ${pos+1} dari ${qs.length}</span> <span class="pill p3">${n} terjawab</span><span class="sync" id="sy">${sinkron}</span><div class="prog" style="margin:10px 0"><i style="width:${n/qs.length*100}%"></i></div>
+${head(q,b)}${ctx(b,q.kategori)}<div class="rate">${L.map((l,i)=>`<label><input type="radio" name="r" value="${i+1}" ${my&&my.nilai==i+1?'checked':''}><b>${i+1}</b>${l}</label>`).join('')}</div>
+<label class="f">Catatan / alasan (opsional)</label><textarea id="cat" rows="2">${esc(my?my.catatan:'')}</textarea><br>
+<div style="display:flex;gap:10px;justify-content:space-between"><button class="btn o" ${pos?'':'disabled'} onclick="ke(${pos-1})">◀ Sebelumnya</button><button class="btn g" onclick="kirim()">Simpan &amp; Lanjut ▶</button></div></div>`}
+function ke(i){pos=i;vPeserta();scrollTo(0,0)}
+/* Jawaban disimpan di perangkat, langsung pindah soal, lalu dikirim di latar belakang. */
+function kirim(){const r=document.querySelector('input[name=r]:checked');if(!r)return toast('Pilih nilai terlebih dahulu');
+const q=Q()[pos],ulang=!!jawabanku(q.id),a={tahun:D.konfig.tahun,nama:S.nama,sekolah:S.sekolah,jabatan:S.jabatan||'',qid:q.id,nilai:+r.value,catatan:$('#cat').value,t:Date.now()+Math.random()};
+antre=antre.filter(x=>!(x.qid===a.qid&&milik(x)));antre.push(a);simpanAntre();
+D.jawaban=D.jawaban.filter(j=>j.qid!==a.qid);D.jawaban.push(a);
+const next=belum(pos+1);ke(ulang&&next>=Q().length?pos+1:next);flush()}
+function status(t){sinkron=t;const e=$('#sy');if(e)e.textContent=t}
+async function flush(){if(kirimJalan||!antre.length||!api())return;kirimJalan=true;let lagi=0;
+const p=antre[0],items=antre.filter(x=>x.tahun===p.tahun&&x.nama===p.nama&&x.sekolah===p.sekolah);
+status('⏳ Mengirim…');
+try{const r=await post({aksi:'jawab',tahun:p.tahun,nama:p.nama,sekolah:p.sekolah,jabatan:p.jabatan,items:items.map(x=>({qid:x.qid,nilai:x.nilai,catatan:x.catatan}))});
+if(r.ok||r.ganti){antre=antre.filter(x=>!items.some(y=>y.t===x.t));simpanAntre();status(antre.length?'⏳ Mengirim…':'✔ Semua tersimpan');lagi=antre.length?100:0;
+if(r.ganti){toast(r.error);if(S&&S.role=='peserta'){pos=-1;D=null;tick(true)}}}
+else if(r.tutup){status('Belum terkirim: pengisian ditutup');if(S&&S.role=='peserta'&&D){D.konfig.status='selesai';vPeserta();jadwal()}}
+else{status('⚠ Belum terkirim, dicoba lagi');lagi=8000}}
+catch(e){status('⚠ Koneksi lemah, dicoba lagi');lagi=5000}
+kirimJalan=false;if(lagi)setTimeout(flush,lagi)}
+addEventListener('online',flush);
+
+/* ---------- TAMPILAN LAYAR ---------- */
+const bar=(l,x)=>`<div class="bar"><span class="l">${esc(l)}</span><div class="t"><i style="width:${(x||0)/5*100}%"></i></div><em>${f1(x)}</em></div>`;
+function pengisi(){const ids=new Set(D.pertanyaan.map(q=>q.id)),m=new Map(),key=x=>lc(x.nama)+'|'+lc(x.sekolah);
+D.peserta.forEach(p=>m.set(key(p),{...p,n:0}));
+D.jawaban.forEach(j=>{if(!ids.has(j.qid))return;if(!m.has(key(j)))m.set(key(j),{nama:j.nama,sekolah:j.sekolah,n:0});m.get(key(j)).n++});
+return [...m.values()]}
+function go(p){page=p;vDisplay();scrollTo(0,0)}
+function vDisplay(){const v=$('#v'),old=$('.list'),top=old?old.scrollTop:0;
+const nav=`<div class="nav noprint">${[['dasbor','📊 Hasil Keseluruhan'],['evaluasi','📝 Evaluasi Program '+D.konfig.tahun],['rekomendasi','🎯 Rekomendasi Program '+(+D.konfig.tahun+1)]].map(t=>`<button class="btn o ${page==t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}</button>`).join('')}<span class="sp"></span><span class="pill ${tutup()?'p2':'p3'}">Pengisian ${tutup()?'ditutup':'dibuka'}</span></div>`;
+v.innerHTML=nav+({dasbor,evaluasi,rekomendasi})[page]();
+if($('.list'))$('.list').scrollTop=top}
+function dasbor(){const a=analisis(),P=pengisi(),nq=D.pertanyaan.length,full=P.filter(p=>nq&&p.n>=nq).length;
+const C=['#c0392b','#e67e22','#e5b93c','#4f8fc9','#1f8a5b'],N=[1,2,3,4,5].map(i=>a.A.filter(j=>j.nilai==i).length),tot=a.A.length;
+let at=0;const g=N.map((n,i)=>{const s=at;at+=tot?n/tot*100:0;return `${C[i]} ${s}% ${at}%`}).join(',');
+const pct=n=>tot?Math.round(n/tot*100):0;
+return `<div class="dash"><div>
+<div class="kpi"><div><small>Skor Keseluruhan</small><b>${f1(a.all)}</b>${pred(a.all)}</div><div><small>Pengisi Masuk</small><b>${P.length}</b>orang</div><div><small>Selesai Mengisi</small><b>${full}</b>dari ${P.length}</div><div><small>Total Jawaban</small><b>${tot}</b>${P.length&&nq?Math.round(tot/(P.length*nq)*100):0}% dari target pengisi masuk</div></div>
+<div class="two"><div class="card"><b>Sebaran Nilai Jawaban</b><div class="leg"><div class="donut" style="background:${tot?`conic-gradient(${g})`:'#e9eef7'}"><div><b>${pct(N[3]+N[4])}%</b><small>nilai 4–5</small></div></div><ul>${N.map((n,i)=>`<li><i style="background:${C[i]}"></i>Nilai ${i+1}: <b>${n}</b> (${pct(n)}%)</li>`).join('')}</ul></div></div>
+<div class="card"><b>Rata-rata per Aspek</b>${KAT.map(k=>bar(k,a.kat[k])).join('')}</div></div>
+<div class="card mt"><b>Rata-rata per Kegiatan (Bulan)</b><div class="cols">${D.bulan.map(b=>{const x=a.bul.find(y=>y.b.no==b.no),s=x?x.avg:null;return `<div title="${esc(b.materi)}">${f1(s)}<div class="t"><i style="height:${(s||0)/5*100}%"></i></div>${esc(String(b.bulan).slice(0,3))}</div>`}).join('')}</div></div></div>
+<div class="card"><b>Pengisi Instrumen yang Sudah Masuk (${P.length})</b><div class="list">${P.length?P.slice().reverse().map(p=>`<div class="who"><b>${esc(p.nama)}</b><small>${esc(p.jabatan||'Jabatan belum diisi')} · ${esc(p.sekolah)}</small><small>${p.n}/${nq} terjawab${nq&&p.n>=nq?' ✔ selesai':''}</small><div class="prog"><i style="width:${nq?Math.min(100,p.n/nq*100):0}%"></i></div></div>`).join(''):'<p>Belum ada yang masuk.</p>'}</div></div></div>`}
+const kosong='<div class="card hero"><h2>Belum ada data jawaban</h2></div>';
+const judul=(c,t)=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><span class="cat">${c}</span><h2 style="margin:8px 0;color:var(--navy)">${t}</h2></div><button class="btn o noprint" onclick="print()">Cetak / PDF</button></div>`;
+function evaluasi(){const a=analisis();if(!a.A.length)return kosong;
+const warna=x=>x==null?'#f0f3f9':x>=4.2?'#bfe5d0':x>=3.4?'#d6e6f7':x>=2.6?'#fdebc3':'#f8cfc9';
+return `<div class="card">${judul('Kesimpulan Otomatis','Evaluasi Program KKKS '+D.konfig.tahun)}
+<div class="kpi"><div><small>Skor Keseluruhan</small><b>${f1(a.all)}</b>${pred(a.all)}</div><div><small>Responden</small><b>${a.pe}</b></div><div><small>Total Jawaban</small><b>${a.A.length}</b></div></div><p style="font-size:16px;line-height:1.7">${esc(a.nar)}</p></div>
+<div class="card mt"><b>Peta Nilai per Kegiatan dan Aspek</b><div class="scroll"><table class="heat"><tr><th>Kegiatan</th>${KAT.map(k=>`<th>${k}</th>`).join('')}<th>Rata-rata</th></tr>${a.bul.map(x=>`<tr><th>${esc(x.b.bulan)} – ${esc(x.b.materi)}</th>${[...KAT.map(k=>x.k[k]),x.avg].map(n=>`<td style="background:${warna(n)}">${f1(n)}</td>`).join('')}</tr>`).join('')}</table></div></div>
+${a.notes.length?`<div class="card mt"><b>Catatan Peserta</b>${a.notes.map(j=>`<div class="note">“${esc(j.catatan)}” <small>— ${esc(j.sekolah)}</small></div>`).join('')}</div>`:''}`}
+function rekomendasi(){const a=analisis();if(!a.A.length)return kosong;
+const P={1:['Prioritas Tinggi','p1'],2:['Prioritas Sedang','p2'],3:['Pertahankan','p3']};
+return `<div class="card">${judul('Rekomendasi','Rekomendasi Program KKKS '+(+D.konfig.tahun+1))}
+<div class="kpi">${[1,2,3].map(i=>`<div><small>${P[i][0]}</small><b>${a.rec.filter(r=>r[0]==i).length}</b>butir</div>`).join('')}</div>
+${a.rec.map(r=>`<div class="rec"><span class="pill ${P[r[0]][1]}">${P[r[0]][0]}</span><div>${esc(r[2])}</div></div>`).join('')}</div>`}
+
+/* ---------- ANALISIS OTOMATIS ---------- */
+function analisis(){const qs=Q(),qm={};qs.forEach(q=>qm[q.id]=q);const A=D.jawaban.filter(j=>qm[j.qid]);
+const grp=f=>{const m={};A.forEach(j=>{const k=f(qm[j.qid]);(m[k]=m[k]||[]).push(+j.nilai)});return m};
+const K=grp(q=>q.kategori),M=grp(q=>q.no),MK=grp(q=>q.no+'|'+q.kategori);
+const kat={};Object.keys(K).forEach(k=>kat[k]=avg(K[k]));
+const bul=D.bulan.map(b=>({b,avg:avg(M[b.no]||[]),k:Object.fromEntries(KAT.map(k=>[k,avg(MK[b.no+'|'+k]||[])]))})).filter(x=>x.avg!=null);
+const all=avg(A.map(j=>j.nilai)),rec=[],pe=new Set(A.map(j=>lc(j.nama)+'|'+lc(j.sekolah))).size;
+bul.forEach(x=>{const n=`${x.b.bulan} – ${x.b.materi}`,k=x.k;
+if(k['Implementasi di Sekolah']!=null&&k['Implementasi di Sekolah']<3.4)rec.push([1,x.k['Implementasi di Sekolah'],`${n}: implementasi di sekolah masih ${pred(k['Implementasi di Sekolah']).toLowerCase()} (${f1(k['Implementasi di Sekolah'])}). Programkan pendampingan lanjutan 2027 (kunjungan sekolah, berbagi praktik baik, in-house training).`]);
+if(k['Pembicara']!=null&&k['Pembicara']<3.4)rec.push([2,k['Pembicara'],`${n}: tinjau pemilihan narasumber dan metode penyampaian (nilai ${f1(k['Pembicara'])}).`]);
+if(k['Keterkaitan Program']!=null&&k['Keterkaitan Program']<3.4)rec.push([2,k['Keterkaitan Program'],`${n}: perjelas pemetaan kegiatan terhadap program ${x.b.keterkaitan} (nilai ${f1(k['Keterkaitan Program'])}).`]);
+if((k['Tujuan Kegiatan']!=null&&k['Tujuan Kegiatan']<3.4)||(k['Indikator Keberhasilan']!=null&&k['Indikator Keberhasilan']<3.4))rec.push([2,Math.min(k['Tujuan Kegiatan']??9,k['Indikator Keberhasilan']??9),`${n}: rumuskan ulang tujuan dan indikator keberhasilan agar lebih terukur dan dipahami anggota.`]);
+if(x.avg>=4.2)rec.push([3,x.avg,`${n}: pertahankan format kegiatan (${f1(x.avg)}) dan jadikan praktik baik untuk direplikasi pada program 2027.`])});
+rec.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+const ks=Object.entries(kat).sort((a,b)=>b[1]-a[1]),bs=bul.slice().sort((a,b)=>b.avg-a.avg),imp=kat['Implementasi di Sekolah'],oth=avg(A.filter(j=>qm[j.qid].tipe!='implementasi').map(j=>j.nilai));
+let nar=`Sebanyak ${pe} responden memberikan ${A.length} jawaban pada ${bul.length} kegiatan bulanan. Skor rata-rata keseluruhan ${f1(all)} dari 5 (${pred(all)}).`;
+if(ks.length)nar+=` Aspek dengan penilaian tertinggi adalah ${ks[0][0]} (${f1(ks[0][1])}), sedangkan terendah adalah ${ks[ks.length-1][0]} (${f1(ks[ks.length-1][1])}).`;
+if(bs.length)nar+=` Kegiatan paling dinilai positif: ${bs[0].b.bulan} (${f1(bs[0].avg)}); yang perlu perhatian lebih: ${bs[bs.length-1].b.bulan} (${f1(bs[bs.length-1].avg)}).`;
+if(imp!=null&&oth!=null){const g=oth-imp;nar+=g>0.4?` Terdapat kesenjangan ${f1(g)} poin antara kualitas kegiatan dan implementasi di sekolah, sehingga 2027 perlu menekankan tindak lanjut dan pendampingan penerapan.`:` Implementasi di sekolah relatif sejalan dengan kualitas kegiatan.`}
+if(!rec.length&&A.length)rec.push([3,5,'Seluruh aspek berada pada kategori baik. Pertahankan pola program 2026 sebagai dasar program 2027 dan tingkatkan dokumentasi praktik baik.']);
+return {A,all,kat,bul,rec,nar,pe,notes:A.filter(j=>j.catatan&&j.catatan.length>25).slice(-6)}}
+/* ---------- ADMIN ---------- */
+async function setK(o){const r=await post({aksi:'konfig',pin:S.pin,nilai:o});if(r.error)return toast(r.error);await tick(true)}
+function vAdmin(){const v=$('#v');v.innerHTML=`<div class="tabs">${[['kontrol','Kontrol Sesi'],['instrumen','Instrumen'],['data','Sesi & Data']].map(t=>`<button class="${tab==t[0]?'on':''}" onclick="tab='${t[0]}';vAdmin()">${t[1]}</button>`).join('')}</div><div id="at"></div>`;({kontrol:aKontrol,instrumen:aInstr,data:aData})[tab]()}
+function aKontrol(){const el=$('#at'),nq=D.pertanyaan.length;
+if(!nq)return el.innerHTML='<div class="card">Instrumen belum ada. Buka tab <b>Instrumen</b> dan muat instrumen bawaan.</div>';
+const P=pengisi();
+el.innerHTML=`<div class="card"><span class="pill ${tutup()?'p2':'p3'}">Pengisian ${tutup()?'ditutup':'dibuka'}</span> <span class="pill">Tahun ${esc(D.konfig.tahun)}</span> <span class="pill">${P.length} pengisi</span> <span class="pill">${P.filter(p=>p.n>=nq).length} selesai</span>
+<p>Peserta mengisi mandiri: setiap jawaban disimpan lalu otomatis lanjut ke soal berikutnya.</p>
+${tutup()?`<button class="btn g" onclick="setK({status:'berjalan'})">▶ Buka Pengisian</button>`:`<button class="btn r" onclick="if(confirm('Tutup pengisian untuk semua peserta?'))setK({status:'selesai'})">■ Tutup Pengisian</button>`}
+<div class="list">${P.map(p=>`<div class="who"><b>${esc(p.nama)}</b><small>${esc(p.jabatan||'-')} · ${esc(p.sekolah)} · ${p.n}/${nq} terjawab</small></div>`).join('')}</div></div>`}
+function aInstr(){const el=$('#at');if(!ED)ED={b:JSON.parse(JSON.stringify(D.bulan)),p:JSON.parse(JSON.stringify(D.pertanyaan))};
+if(!ED.b.length)return el.innerHTML=`<div class="card"><p>Belum ada instrumen di Google Sheet.</p><button class="btn g" onclick="seed()">Muat Instrumen Bawaan (12 bulan)</button></div>`;
+const F=[['materi','Materi Kegiatan'],['tujuan','Tujuan Kegiatan'],['pembicara','Pembicara'],['indikator','Indikator Keberhasilan'],['keterkaitan','Keterkaitan Program (Dinas/PMM/IKM)'],['tempat','Tempat']];
+el.innerHTML=`<div class="card noprint" style="margin-bottom:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="btn g" onclick="saveI()">💾 Simpan ke Google Sheet</button><button class="btn o" onclick="if(confirm('Ganti semua dengan instrumen bawaan?'))seed()">Muat Ulang Bawaan</button><small>Perubahan baru tersimpan setelah menekan Simpan.</small></div>`+ED.b.map((b,i)=>`<details class="mon"><summary>${esc(b.no)}. ${esc(b.bulan)} — ${esc(b.materi)}</summary><div class="in"><div class="grid5">${F.map(f=>`<div><label class="f">${f[1]}</label><input value="${esc(b[f[0]])}" oninput="ED.b[${i}].${f[0]}=this.value"></div>`).join('')}</div><h4>Pertanyaan</h4>
+${ED.p.map((q,j)=>q.no==b.no?`<div class="qr"><select onchange="ED.p[${j}].kategori=this.value">${KAT.map(k=>`<option ${k==q.kategori?'selected':''}>${k}</option>`).join('')}</select><textarea rows="2" oninput="ED.p[${j}].teks=this.value">${esc(q.teks)}</textarea><input type="number" title="urutan" value="${q.urutan}" oninput="ED.p[${j}].urutan=+this.value"><button class="btn r s" onclick="ED.p.splice(${j},1);aInstr()">✕</button></div>`:'').join('')}
+<button class="btn o s" onclick="ED.p.push({id:'q'+Date.now(),no:${b.no},kategori:'Tujuan Kegiatan',teks:'',tipe:'skala',urutan:${Math.max(0,...ED.p.filter(q=>q.no==b.no).map(q=>+q.urutan))+1}});aInstr()">+ Tambah Pertanyaan</button></div></details>`).join('')}
+async function seed(){const p=[];DEF.forEach(b=>p.push(...defQ(b)));ED={b:DEF.map(x=>({...x})),p};await saveI()}
+async function saveI(){ED.p.forEach(q=>q.tipe=q.kategori=='Implementasi di Sekolah'?'implementasi':'skala');const r=await post({aksi:'simpanInstrumen',pin:S.pin,bulan:ED.b,pertanyaan:ED.p});toast(r.error||'Instrumen tersimpan ✔');ED=null;await tick(true);if(tab=='instrumen')vAdmin()}
+function aData(){const c=D.konfig;$('#at').innerHTML=`<div class="card"><h3 style="margin-top:0">Sesi &amp; Data</h3><p>Sesi aktif: tahun <b>${c.tahun}</b> · ${D.jawaban.length} jawaban · ${D.peserta.length} peserta. Semua data tersimpan di Google Sheet (tab <i>Jawaban</i> &amp; <i>Peserta</i>) per tahun.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" onclick="csv()">⬇ Unduh Jawaban (CSV)</button><button class="btn o" onclick="tick(true)">⟳ Perbarui Data</button></div>
+<h4>Mulai Sesi Tahun Baru</h4><p>Instrumen dipakai ulang; jawaban tahun sebelumnya tetap tersimpan di Sheet.</p><div style="display:flex;gap:10px;max-width:420px"><input id="th" placeholder="mis. 2027"><button class="btn g" onclick="sesiBaru()">Mulai</button></div></div>`}
+async function sesiBaru(){const t=$('#th').value.trim();if(!/^\d{4}$/.test(t))return toast('Isi tahun 4 digit');if(!confirm('Mulai sesi tahun '+t+'?'))return;const r=await post({aksi:'sesiBaru',pin:S.pin,tahun:t});toast(r.error||'Sesi baru dimulai');await tick(true);vAdmin()}
+function csv(){const qm={};D.pertanyaan.forEach(q=>qm[q.id]=q);const e=x=>'"'+String(x??'').replace(/"/g,'""')+'"';
+const rows=[['Tahun','Nama','Sekolah','Bulan','Aspek','Pertanyaan','Nilai','Catatan'],...D.jawaban.map(j=>{const q=qm[j.qid]||{};return [D.konfig.tahun,j.nama,j.sekolah,B(q.no).bulan,q.kategori,q.teks,j.nilai,j.catatan]})];
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(e).join(',')).join('\n')],{type:'text/csv'}));a.download='jawaban-kkks-'+D.konfig.tahun+'.csv';a.click()}
+S?start():viewLogin();
+flush();
+</script></body></html>
